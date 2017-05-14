@@ -20,7 +20,7 @@
 
 ### Building managed code in core-setup
 
-See in *debian/rules* the disabled code after `ifeq (,)`. Currently, it fails, because a *csproj* is executed, which doesn't work on Linux. This has to be a call of `dotnet msbuild` or `Tools/msbuild.sh`.
+See in *debian/rules* the disabled code after `ifneq (,)`. Currently, it fails, because a *csproj* is executed, which doesn't work on Linux. This has to be a call of `dotnet msbuild` or `Tools/msbuild.sh`.
 
 ```
 /home/joerg/git/dotnet-core-setup/Tools/dotnetcli/dotnet /usr/lib/dotnet/bootstrap-tools/run.exe build
