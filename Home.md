@@ -29,3 +29,14 @@ Running: /home/joerg/git/dotnet-core-setup/Tools/msbuild.sh /nologo /verbosity:m
   /bin/sh: 2: /tmp/tmp0cea283e60184d14b1232489de337825.exec.cmd: /home/joerg/git/dotnet-core-setup/src/pkg/deps/deps.csproj: Permission denied
 /home/joerg/git/dotnet-core-setup/build.proj(60,5): error MSB3073: The command " "/home/joerg/git/dotnet-core-setup/src/pkg/deps/deps.csproj" " exited with code 126.
 ```
+
+### *dpkg-shlibdeps* warnings in corefx and coreclr
+
+```
+dpkg-shlibdeps: warning: tried to merge the same object (ld-linux-x86-64.so.2) twice in a symfile
+dpkg-shlibdeps: warning: debian/dotnet/usr/lib/dotnet/host/fxr/2.0.0-preview2/libhostfxr.so contains an unresolvable reference to symbol dlerror: it's probably a plugin
+dpkg-shlibdeps: warning: 3 other similar warnings have been skipped (use -v to see them all)
+dpkg-shlibdeps: warning: tried to merge the same object (ld-linux-x86-64.so.2) twice in a symfile
+dpkg-shlibdeps: warning: debian/dotnet/usr/lib/dotnet/shared/Microsoft.NETCore.App/2.0.0-preview2/libhostpolicy.so contains an unresolvable reference to symbol dlerror: it's probably a plugin
+dpkg-shlibdeps: warning: 4 other similar warnings have been skipped (use -v to see them all)
+```
